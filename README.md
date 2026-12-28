@@ -15,6 +15,8 @@
 
 ## 新しい科目で使う最短手順
 
+> **📄 手順マニュアル PDF：** GitHub テンプレート方式（パターンA）の詳細手順は **`MANUAL.pdf`**（編集用ソース：[`docs/manual.html`](docs/manual.html)）に A4 全 5 ページでまとめています。
+
 1. **リポジトリを複製する**
    - GitHub 上でこのリポジトリを「Template repository」に設定し、`Use this template` で新科目用リポジトリを作成（またはフォルダを別名コピー）。
 2. **依存関係を入れて動作確認**

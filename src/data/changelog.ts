@@ -19,6 +19,21 @@ export interface ChangelogEntry {
  */
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: '1.0.2',
+    date: '2026-12-29',
+    title: 'GitHubテンプレート運用マニュアルPDFを追加',
+    changes: [
+      {
+        category: 'feature',
+        text: 'パターンA（GitHub Template方式）専用の作成・公開マニュアル MANUAL.pdf（全5ページ・A4印刷対応）および編集用ソース docs/manual.html を追加',
+      },
+      {
+        category: 'improve',
+        text: 'README.md に MANUAL.pdf / docs/manual.html の案内を追記',
+      },
+    ],
+  },
+  {
     version: '1.0.1',
     date: '2026-12-29',
     title: 'Gemini用原稿作成プロンプトと_materials除外設定を追加',
