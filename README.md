@@ -27,7 +27,8 @@
    - `index.html` の `<title>` / `apple-mobile-web-app-title` と `vite.config.ts` の `manifest` を更新。
    - `public/icon.svg`（および `pwa-192x192.png` / `pwa-512x512.png` / `apple-touch-icon.png`）を科目向けに差し替え。
 4. **教材データを流し込む**
-   - **`PROMPTS.md`** のコピペ用プロンプトを使って、講義資料・過去問から各章データ・公式シート・ステップ解法・頻出表を生成します。
+   - **`PROMPTS.md`** のコピペ用プロンプト（プロンプト 0 の Gemini 用原稿作成プロンプト〜プロンプト 5）を使って、講義資料・過去問から各章データ・公式シート・ステップ解法・頻出表を生成します。
+   - 元の PDF・画像・数表資料は `_materials/` に配置すると、Git に含めずに AI エージェントへ直接参照させられます（`.gitignore` 済み）。
 5. **検証してデプロイ**
    ```bash
    npm run lint

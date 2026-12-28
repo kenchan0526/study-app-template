@@ -19,6 +19,21 @@ export interface ChangelogEntry {
  */
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: '1.0.1',
+    date: '2026-12-29',
+    title: 'Gemini用原稿作成プロンプトと_materials除外設定を追加',
+    changes: [
+      {
+        category: 'improve',
+        text: 'PROMPTS.md に Gemini 用の教材原稿（Markdown）作成プロンプト（プロンプト 0）とハイブリッド運用手順を追記',
+      },
+      {
+        category: 'improve',
+        text: '.gitignore にローカル資料用フォルダ _materials/ を追加し、README.md にも利用案内を追記',
+      },
+    ],
+  },
+  {
     version: '1.0.0',
     date: '2026-12-29',
     title: '初回リリース（テンプレート初期構築）',
